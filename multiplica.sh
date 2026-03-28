@@ -1,0 +1,1 @@
+g++ -o multiplica multiplica.cpp -llapacke -lblas -llapack && ./multiplica
